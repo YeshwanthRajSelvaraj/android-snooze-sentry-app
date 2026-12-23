@@ -1,4 +1,4 @@
-package com.amrita.cys.snoozesentry.data
+package com.yesh.snoozesentry.data
 
 import android.app.AppOpsManager
 import android.app.usage.UsageEvents
@@ -9,7 +9,7 @@ import android.content.pm.PackageManager
 import android.os.Build
 import android.os.Process
 import android.provider.Settings
-import com.amrita.cys.snoozesentry.service.CameraSnapshotHelper
+import com.yesh.snoozesentry.service.CameraSnapshotHelper
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -351,14 +351,10 @@ class IntrusionRepository(private val context: Context) {
 
         return buildString {
             appendLine("=======================================================")
-            appendLine("      AMRITA VISHWA VIDYAPEETHAM - CHENNAI CAMPUS      ")
-            appendLine(" DEPARTMENT OF CYBER SECURITY // FORENSIC AUDIT REPORT ")
+            appendLine("         SNOOZE SENTRY - SECURITY MONITORING          ")
+            appendLine("            DEVICE INTRUSION & FORENSIC REPORT           ")
             appendLine("=======================================================")
-            appendLine("COURSE: 24CYS284 - Android Application Development")
-            appendLine("GUIDE : Dr. S. Udhayakumar, Associate Professor, Cyber Security")
-            appendLine("STUDENT: Tamizh Selvi L")
-            appendLine("ROLL NO: CH.SC.U4CYS23019")
-            appendLine("PROJECT: Problem Statement 9 - Unattended Phone Intrusion & Snooze Detector")
+            appendLine("PROJECT: Unattended Phone Intrusion & Snooze Detector")
             appendLine("-------------------------------------------------------")
             appendLine("SESSION ID        : ${session.id}")
             appendLine("ABSENCE START     : ${dateFmt.format(Date(session.startTime))}")

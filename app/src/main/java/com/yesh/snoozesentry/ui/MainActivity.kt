@@ -1,4 +1,4 @@
-package com.amrita.cys.snoozesentry.ui
+package com.yesh.snoozesentry.ui
 
 import android.Manifest
 import android.content.Intent
@@ -28,9 +28,9 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.content.ContextCompat
-import com.amrita.cys.snoozesentry.data.SessionStatus
-import com.amrita.cys.snoozesentry.ui.components.*
-import com.amrita.cys.snoozesentry.ui.theme.*
+import com.yesh.snoozesentry.data.SessionStatus
+import com.yesh.snoozesentry.ui.components.*
+import com.yesh.snoozesentry.ui.theme.*
 
 class MainActivity : ComponentActivity() {
 
@@ -86,7 +86,7 @@ class MainActivity : ComponentActivity() {
         val sendIntent = Intent().apply {
             action = Intent.ACTION_SEND
             putExtra(Intent.EXTRA_TEXT, reportText)
-            putExtra(Intent.EXTRA_SUBJECT, "SnoozeSentry Intrusion Forensic Report - Tamizh Selvi L")
+            putExtra(Intent.EXTRA_SUBJECT, "SnoozeSentry Intrusion Forensic Report")
             type = "text/plain"
         }
         val shareIntent = Intent.createChooser(sendIntent, "Export Forensic Report")
@@ -112,7 +112,7 @@ fun MainScreen(
 
     Scaffold(
         topBar = {
-            AmritaStudentHeader()
+            AppHeader()
         },
         bottomBar = {
             NavigationBar(
@@ -125,9 +125,9 @@ fun MainScreen(
                     icon = { Icon(Icons.Default.Sensors, contentDescription = "Monitor") },
                     label = { Text("Phase 1: Motion", fontSize = 11.sp) },
                     colors = NavigationBarItemDefaults.colors(
-                        selectedIconColor = AmritaCrimson,
-                        selectedTextColor = AmritaGold,
-                        indicatorColor = AmritaCrimson.copy(alpha = 0.2f),
+                        selectedIconColor = CrimsonAccent,
+                        selectedTextColor = GoldAccent,
+                        indicatorColor = CrimsonAccent.copy(alpha = 0.2f),
                         unselectedIconColor = TextMuted,
                         unselectedTextColor = TextMuted
                     )
@@ -151,9 +151,9 @@ fun MainScreen(
                     icon = { Icon(Icons.Default.Report, contentDescription = "Report") },
                     label = { Text("Phase 3: Report", fontSize = 11.sp) },
                     colors = NavigationBarItemDefaults.colors(
-                        selectedIconColor = AmritaGold,
-                        selectedTextColor = AmritaGold,
-                        indicatorColor = AmritaGold.copy(alpha = 0.2f),
+                        selectedIconColor = GoldAccent,
+                        selectedTextColor = GoldAccent,
+                        indicatorColor = GoldAccent.copy(alpha = 0.2f),
                         unselectedIconColor = TextMuted,
                         unselectedTextColor = TextMuted
                     )
@@ -191,7 +191,7 @@ fun MainScreen(
                                 "3. If someone picks up your phone while away (motion > threshold), an intrusion event is logged.",
                                 "4. The front-facing camera silently snaps an intruder proof selfie photo."
                             ),
-                            tagColor = AmritaCrimson
+                            tagColor = CrimsonAccent
                         )
                     }
                 }
@@ -240,7 +240,7 @@ fun MainScreen(
                                 "2. Tapping any photo thumbnail opens the full forensic camera evidence dialog.",
                                 "3. Tap 'Export & Share Forensic Audit Report' to send or save a verified incident certificate with Tamizh Selvi L & Amrita branding."
                             ),
-                            tagColor = AmritaGold
+                            tagColor = GoldAccent
                         )
                     }
                 }

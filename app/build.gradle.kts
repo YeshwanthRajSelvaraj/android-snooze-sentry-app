@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.amrita.cys.snoozesentry"
+    namespace = "com.yesh.snoozesentry"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.amrita.cys.snoozesentry"
+        applicationId = "com.yesh.snoozesentry"
         minSdk = 26
         targetSdk = 34
         versionCode = 1

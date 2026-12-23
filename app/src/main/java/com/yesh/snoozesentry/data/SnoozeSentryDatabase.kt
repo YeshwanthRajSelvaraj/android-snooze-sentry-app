@@ -1,4 +1,4 @@
-package com.amrita.cys.snoozesentry.data
+package com.yesh.snoozesentry.data
 
 import android.content.ContentValues
 import android.content.Context

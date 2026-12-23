@@ -1,4 +1,4 @@
-package com.amrita.cys.snoozesentry.ui.components
+package com.yesh.snoozesentry.ui.components
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -17,8 +17,8 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.amrita.cys.snoozesentry.data.AppUsageItem
-import com.amrita.cys.snoozesentry.ui.theme.*
+import com.yesh.snoozesentry.data.AppUsageItem
+import com.yesh.snoozesentry.ui.theme.*
 
 @Composable
 fun AppUsageSection(
@@ -291,7 +291,7 @@ private fun AppUsageItemRow(app: AppUsageItem) {
                     )
                     Text(
                         text = "Opened: ${app.formattedTime}",
-                        color = AmritaGold,
+                        color = GoldAccent,
                         fontSize = 10.5.sp,
                         fontFamily = FontFamily.Monospace,
                         fontWeight = FontWeight.Medium

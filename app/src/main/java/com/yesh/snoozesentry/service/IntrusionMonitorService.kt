@@ -1,4 +1,4 @@
-package com.amrita.cys.snoozesentry.service
+package com.yesh.snoozesentry.service
 
 import android.app.Notification
 import android.app.PendingIntent
@@ -14,9 +14,9 @@ import android.os.Build
 import android.os.IBinder
 import android.util.Log
 import androidx.core.app.NotificationCompat
-import com.amrita.cys.snoozesentry.R
-import com.amrita.cys.snoozesentry.SnoozeSentryApp
-import com.amrita.cys.snoozesentry.ui.MainActivity
+import com.yesh.snoozesentry.R
+import com.yesh.snoozesentry.SnoozeSentryApp
+import com.yesh.snoozesentry.ui.MainActivity
 import kotlin.math.abs
 import kotlin.math.sqrt
 
@@ -25,7 +25,7 @@ class IntrusionMonitorService : Service(), SensorEventListener {
     companion object {
         private const val TAG = "IntrusionMonitorService"
         private const val NOTIFICATION_ID = 2026
-        private const val ACTION_STOP = "com.amrita.cys.snoozesentry.STOP_SERVICE"
+        private const val ACTION_STOP = "com.yesh.snoozesentry.STOP_SERVICE"
 
         fun start(context: Context) {
             val intent = Intent(context, IntrusionMonitorService::class.java)
@@ -129,7 +129,7 @@ class IntrusionMonitorService : Service(), SensorEventListener {
         return NotificationCompat.Builder(this, SnoozeSentryApp.CHANNEL_ID)
             .setContentTitle("SnoozeSentry // Unattended Intrusion Monitor")
             .setContentText(content)
-            .setSmallIcon(R.drawable.amrita_logo)
+            .setSmallIcon(R.drawable.ic_snooze_sentry)
             .setContentIntent(pendingIntent)
             .addAction(android.R.drawable.ic_menu_close_clear_cancel, "Disarm & Stop", stopPendingIntent)
             .setOngoing(true)

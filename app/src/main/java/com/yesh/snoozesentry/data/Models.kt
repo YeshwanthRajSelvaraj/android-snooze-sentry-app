@@ -1,10 +1,8 @@
-package com.amrita.cys.snoozesentry.data
+package com.yesh.snoozesentry.data
 
 /**
- * Data models for Problem Statement 9:
+ * Data models for Snooze Sentry
  * Unattended Phone Intrusion & Snooze Detector
- * Student: Tamizh Selvi L (Roll No: CH.SC.U4CYS23019)
- * Course: 24CYS284 - Android Application Development
  */
 
 enum class SessionStatus {

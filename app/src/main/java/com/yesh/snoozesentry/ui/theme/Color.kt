@@ -1,10 +1,10 @@
-package com.amrita.cys.snoozesentry.ui.theme
+package com.yesh.snoozesentry.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val AmritaCrimson = Color(0xFFA3133F)
-val AmritaMaroon = Color(0xFF78082A)
-val AmritaGold = Color(0xFFF5A623)
+val CrimsonAccent = Color(0xFFA3133F)
+val MaroonSurface = Color(0xFF78082A)
+val GoldAccent = Color(0xFFF5A623)
 
 val CyberBackground = Color(0xFF090D16)
 val CyberSurface = Color(0xFF131B2E)

@@ -1,11 +1,11 @@
-package com.amrita.cys.snoozesentry.ui
+package com.yesh.snoozesentry.ui
 
 import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.amrita.cys.snoozesentry.SnoozeSentryApp
-import com.amrita.cys.snoozesentry.data.*
-import com.amrita.cys.snoozesentry.service.IntrusionMonitorService
+import com.yesh.snoozesentry.SnoozeSentryApp
+import com.yesh.snoozesentry.data.*
+import com.yesh.snoozesentry.service.IntrusionMonitorService
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch
 

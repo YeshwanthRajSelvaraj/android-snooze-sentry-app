@@ -1,4 +1,4 @@
-package com.amrita.cys.snoozesentry.ui.components
+package com.yesh.snoozesentry.ui.components
 
 import android.graphics.BitmapFactory
 import androidx.compose.foundation.Image
@@ -22,7 +22,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
-import com.amrita.cys.snoozesentry.ui.theme.*
+import com.yesh.snoozesentry.ui.theme.*
 import java.io.File
 
 @Composable
@@ -49,7 +49,7 @@ fun IntruderPhotoDialog(
             shape = RoundedCornerShape(16.dp),
             colors = CardDefaults.cardColors(containerColor = CyberCard),
             border = CardDefaults.outlinedCardBorder().copy(
-                brush = androidx.compose.ui.graphics.SolidColor(AmritaCrimson)
+                brush = androidx.compose.ui.graphics.SolidColor(CrimsonAccent)
             )
         ) {
             Column(
@@ -130,7 +130,7 @@ fun IntruderPhotoDialog(
                 )
                 Text(
                     text = "Tamizh Selvi L (CH.SC.U4CYS23019) // Amrita CYS",
-                    color = AmritaGold,
+                    color = GoldAccent,
                     fontSize = 10.5.sp,
                     fontWeight = FontWeight.Medium
                 )
@@ -140,7 +140,7 @@ fun IntruderPhotoDialog(
                 Button(
                     onClick = onDismiss,
                     modifier = Modifier.fillMaxWidth(),
-                    colors = ButtonDefaults.buttonColors(containerColor = AmritaCrimson),
+                    colors = ButtonDefaults.buttonColors(containerColor = CrimsonAccent),
                     shape = RoundedCornerShape(8.dp)
                 ) {
                     Text(text = "Close Evidence", fontWeight = FontWeight.Bold)

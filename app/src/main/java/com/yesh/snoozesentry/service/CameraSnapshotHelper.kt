@@ -1,4 +1,4 @@
-package com.amrita.cys.snoozesentry.service
+package com.yesh.snoozesentry.service
 
 import android.Manifest
 import android.annotation.SuppressLint
@@ -202,7 +202,7 @@ class CameraSnapshotHelper(private val context: Context) {
         val timeStr = SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.US).format(Date())
         canvas.drawText("🚨 SNOOZESENTRY INTRUSION DETECTED", 20f, dest.height - 65f, redPaint)
         canvas.drawText("Time: $timeStr | Motion Spike: ${"%.2f".format(delta)} m/s²", 20f, dest.height - 35f, textPaint)
-        canvas.drawText("Tamizh Selvi L (CH.SC.U4CYS23019) // AMRITA CYS", 20f, dest.height - 12f, textPaint)
+        canvas.drawText("Snooze Sentry // Forensic Capture", 20f, dest.height - 12f, textPaint)
 
         return dest
     }
@@ -272,7 +272,7 @@ class CameraSnapshotHelper(private val context: Context) {
 
         // Top Header Banner
         val headerPaint = Paint().apply {
-            color = Color.argb(220, 163, 19, 63) // Amrita Crimson
+            color = Color.argb(220, 163, 19, 63)
             style = Paint.Style.FILL
         }
         canvas.drawRect(0f, 0f, width.toFloat(), 55f, headerPaint)
@@ -283,7 +283,7 @@ class CameraSnapshotHelper(private val context: Context) {
             typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD)
             isAntiAlias = true
         }
-        canvas.drawText("AMRITA CYS // FORENSIC FRONT CAMERA CAPTURE", 20f, 35f, headerTextPaint)
+        canvas.drawText("SNOOZE SENTRY // FRONT CAMERA CAPTURE", 20f, 35f, headerTextPaint)
 
         // Bottom Telemetry Panel
         val footerPaint = Paint().apply {
@@ -308,7 +308,7 @@ class CameraSnapshotHelper(private val context: Context) {
         }
         val dateFmt = SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.US).format(Date())
         canvas.drawText("Timestamp: $dateFmt | Motion G: ${"%.2f".format(deltaMotion)} m/s²", 20f, height - 50f, textPaint)
-        canvas.drawText("Student: Tamizh Selvi L | Reg: CH.SC.U4CYS23019", 20f, height - 22f, textPaint)
+        canvas.drawText("Snooze Sentry Security Capture", 20f, height - 22f, textPaint)
 
         FileOutputStream(photoFile).use { out ->
             bitmap.compress(Bitmap.CompressFormat.JPEG, 92, out)

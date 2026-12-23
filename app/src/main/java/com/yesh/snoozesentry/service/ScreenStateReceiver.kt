@@ -1,10 +1,10 @@
-package com.amrita.cys.snoozesentry.service
+package com.yesh.snoozesentry.service
 
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.util.Log
-import com.amrita.cys.snoozesentry.SnoozeSentryApp
+import com.yesh.snoozesentry.SnoozeSentryApp
 
 class ScreenStateReceiver : BroadcastReceiver() {
 

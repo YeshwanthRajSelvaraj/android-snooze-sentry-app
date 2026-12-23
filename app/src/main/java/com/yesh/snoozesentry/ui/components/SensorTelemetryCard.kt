@@ -1,4 +1,4 @@
-package com.amrita.cys.snoozesentry.ui.components
+package com.yesh.snoozesentry.ui.components
 
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.animateFloatAsState
@@ -20,9 +20,9 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.amrita.cys.snoozesentry.data.SensorTelemetry
-import com.amrita.cys.snoozesentry.data.SessionStatus
-import com.amrita.cys.snoozesentry.ui.theme.*
+import com.yesh.snoozesentry.data.SensorTelemetry
+import com.yesh.snoozesentry.data.SessionStatus
+import com.yesh.snoozesentry.ui.theme.*
 
 @Composable
 fun SensorTelemetryCard(
@@ -204,7 +204,7 @@ fun SensorTelemetryCard(
                     )
                     Text(
                         text = "${"%.1f".format(sensitivity)} m/s²",
-                        color = AmritaGold,
+                        color = GoldAccent,
                         fontSize = 12.sp,
                         fontFamily = FontFamily.Monospace,
                         fontWeight = FontWeight.Bold
@@ -217,8 +217,8 @@ fun SensorTelemetryCard(
                     valueRange = 1.0f..5.0f,
                     steps = 8,
                     colors = SliderDefaults.colors(
-                        thumbColor = AmritaCrimson,
-                        activeTrackColor = AmritaCrimson,
+                        thumbColor = CrimsonAccent,
+                        activeTrackColor = CrimsonAccent,
                         inactiveTrackColor = CyberCardBorder
                     )
                 )
@@ -245,7 +245,7 @@ fun SensorTelemetryCard(
                     onClick = onToggleArm,
                     modifier = Modifier.weight(1f),
                     colors = ButtonDefaults.buttonColors(
-                        containerColor = if (isArmed) CyberRed else AmritaCrimson
+                        containerColor = if (isArmed) CyberRed else CrimsonAccent
                     ),
                     shape = RoundedCornerShape(10.dp)
                 ) {

@@ -1,4 +1,4 @@
-package com.amrita.cys.snoozesentry.ui.theme
+package com.yesh.snoozesentry.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle

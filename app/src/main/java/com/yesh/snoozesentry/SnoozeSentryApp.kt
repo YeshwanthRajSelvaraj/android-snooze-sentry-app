@@ -1,10 +1,10 @@
-package com.amrita.cys.snoozesentry
+package com.yesh.snoozesentry
 
 import android.app.Application
 import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.os.Build
-import com.amrita.cys.snoozesentry.data.IntrusionRepository
+import com.yesh.snoozesentry.data.IntrusionRepository
 
 class SnoozeSentryApp : Application() {
 

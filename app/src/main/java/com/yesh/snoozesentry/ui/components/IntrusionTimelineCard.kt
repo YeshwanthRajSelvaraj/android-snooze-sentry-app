@@ -1,4 +1,4 @@
-package com.amrita.cys.snoozesentry.ui.components
+package com.yesh.snoozesentry.ui.components
 
 import android.graphics.BitmapFactory
 import androidx.compose.foundation.Image
@@ -21,10 +21,10 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.amrita.cys.snoozesentry.data.IntrusionEvent
-import com.amrita.cys.snoozesentry.data.MonitoringSession
-import com.amrita.cys.snoozesentry.data.SessionStatus
-import com.amrita.cys.snoozesentry.ui.theme.*
+import com.yesh.snoozesentry.data.IntrusionEvent
+import com.yesh.snoozesentry.data.MonitoringSession
+import com.yesh.snoozesentry.data.SessionStatus
+import com.yesh.snoozesentry.ui.theme.*
 import java.io.File
 import java.text.SimpleDateFormat
 import java.util.*
@@ -61,7 +61,7 @@ fun IntrusionTimelineCard(
                         modifier = Modifier
                             .size(10.dp)
                             .clip(CircleShape)
-                            .background(AmritaGold)
+                            .background(GoldAccent)
                     )
                     Spacer(modifier = Modifier.width(8.dp))
                     Text(
@@ -80,7 +80,7 @@ fun IntrusionTimelineCard(
                     Icon(
                         imageVector = Icons.Default.Share,
                         contentDescription = "Share Report",
-                        tint = AmritaGold
+                        tint = GoldAccent
                     )
                 }
             }
@@ -126,7 +126,7 @@ fun IntrusionTimelineCard(
                         label = "PHOTOS",
                         value = "$photosCount",
                         sub = "Front Cam",
-                        color = AmritaGold,
+                        color = GoldAccent,
                         modifier = Modifier.weight(1f)
                     )
                 }
@@ -194,7 +194,7 @@ fun IntrusionTimelineCard(
             Button(
                 onClick = onShareReport,
                 modifier = Modifier.fillMaxWidth(),
-                colors = ButtonDefaults.buttonColors(containerColor = AmritaCrimson),
+                colors = ButtonDefaults.buttonColors(containerColor = CrimsonAccent),
                 shape = RoundedCornerShape(10.dp)
             ) {
                 Icon(
@@ -269,7 +269,7 @@ private fun TimelineNodeRow(
         "PHONE_PICKED_UP", "MOTION_DETECTED" -> Pair(CyberRed, Icons.Default.Vibration)
         "APP_LAUNCHED" -> Pair(CyberCyan, Icons.Default.OpenInNew)
         "SCREEN_UNLOCKED" -> Pair(CyberGreen, Icons.Default.LockOpen)
-        else -> Pair(AmritaGold, Icons.Default.Info)
+        else -> Pair(GoldAccent, Icons.Default.Info)
     }
 
     Row(
