@@ -2,7 +2,7 @@
 
 Review screen activity and motion events from a consented monitoring session on a test device.
 
-[Download debug APKs](https://github.com/YeshwanthRajSelvaraj/snooze-sentry-intrusion-detector/releases/tag/debug-1) &middot; [Architecture](#end-to-end-architecture) &middot; [Tech stack](#tech-stack) &middot; [Build and install](#build-and-install)
+[Download debug APKs](https://github.com/YeshwanthRajSelvaraj/android-snooze-sentry-app/releases/tag/debug-1) &middot; [Architecture](#end-to-end-architecture) &middot; [Tech stack](#tech-stack) &middot; [Build and install](#build-and-install)
 
 ## End-to-End Architecture
 
@@ -60,8 +60,8 @@ Use **JDK 21**, Android Studio, and an Android SDK with the target platform inst
 | `app` | `com.yesh.snoozesentry` | 26 | 34 | [Kotlin](app/src/main/java) |
 
 ```sh
-git clone https://github.com/YeshwanthRajSelvaraj/snooze-sentry-intrusion-detector.git
-cd snooze-sentry-intrusion-detector
+git clone https://github.com/YeshwanthRajSelvaraj/android-snooze-sentry-app.git
+cd android-snooze-sentry-app
 ./gradlew assembleDebug testDebugUnitTest
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 ```
