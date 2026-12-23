@@ -1,0 +1,12 @@
+<resources>
+    <color name="amrita_crimson">#A3133F</color>
+    <color name="amrita_dark">#78082A</color>
+    <color name="amrita_gold">#F5A623</color>
+    <color name="cyber_dark">#0F172A</color>
+    <color name="cyber_surface">#1E293B</color>
+    <color name="cyber_card">#334155</color>
+    <color name="cyber_accent">#38BDF8</color>
+    <color name="cyber_danger">#EF4444</color>
+    <color name="cyber_success">#10B981</color>
+    <color name="white">#FFFFFF</color>
+</resources>
