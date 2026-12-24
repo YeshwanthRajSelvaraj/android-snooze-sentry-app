@@ -129,7 +129,7 @@ fun IntruderPhotoDialog(
                     fontFamily = FontFamily.Monospace
                 )
                 Text(
-                    text = "Tamizh Selvi L (CH.SC.U4CYS23019) // Amrita CYS",
+                    text = "Amrita CYS",
                     color = GoldAccent,
                     fontSize = 10.5.sp,
                     fontWeight = FontWeight.Medium

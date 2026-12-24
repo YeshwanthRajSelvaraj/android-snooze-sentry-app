@@ -238,7 +238,7 @@ fun MainScreen(
                             bulletPoints = listOf(
                                 "1. Displays a chronological step-by-step timeline of everything that happened while away.",
                                 "2. Tapping any photo thumbnail opens the full forensic camera evidence dialog.",
-                                "3. Tap 'Export & Share Forensic Audit Report' to send or save a verified incident certificate with Tamizh Selvi L & Amrita branding."
+                                "3. Tap 'Export & Share Forensic Audit Report' to send or save a verified incident certificate with Amrita branding."
                             ),
                             tagColor = GoldAccent
                         )
