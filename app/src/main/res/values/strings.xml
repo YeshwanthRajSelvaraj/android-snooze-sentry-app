@@ -1,5 +1,7 @@
 <resources>
-    <string name="app_name">SnoozeSentry</string>
+    <string name="app_name">SnoozeSentry - Tamizh Selvi L (CH.SC.U4CYS23019)</string>
+    <string name="student_name">Tamizh Selvi L</string>
+    <string name="student_roll">CH.SC.U4CYS23019</string>
     <string name="course_code">Android Application Development 24CYS284</string>
     <string name="faculty_name">Dr. S. Udhayakumar, Associate Professor, Cyber Security</string>
     <string name="problem_title">Problem Statement 9: Unattended Phone Intrusion &amp; Snooze Detector</string>
