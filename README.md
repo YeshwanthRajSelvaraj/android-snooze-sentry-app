@@ -79,3 +79,7 @@ Use your own test device. Review permissions, start monitoring, lock and unlock,
 - Distinguish denied permissions or unavailable emulator sensors from application logic errors.
 
 Debug builds are provided for local testing and verification.
+
+---
+
+If you find this project useful, please consider giving it a ⭐ star!
